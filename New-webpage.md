@@ -1,4 +1,8 @@
 How to create new webpage
 
-In Cloudfare:
-change DNS to 213.136.75.193 
+In cloudflare:
+
+1. Change DNS to 213.136.75.193 
+1. Create rule http://*awgifts.sk* Always use HTTPS
+ 
+
