@@ -47,3 +47,7 @@ cd /etc/apache2/sites-available/
 
     CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
+
+sudo pico aw.au.ca.conf
+
+sudo a2ensite aw.au.ca.conf
