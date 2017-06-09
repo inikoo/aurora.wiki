@@ -10,16 +10,12 @@ In server (213.136.75.193)
 cd /etc/apache2/sites-available/
 
 
-
     <VirtualHost *:80>
-    ServerAdmin webmaster@localhost
-    ServerName hipangels.com
-    ServerAlias www.hipangels.com
-    DocumentRoot /home/inikoo/ha
+    ServerAdmin raul@inikoo.com
+    ServerName agnesandcat.org
+    ServerAlias www.agnesandcat.org
+    DocumentRoot /home/inikoo/aw.au/EcomB2B
 
-    <IfModule php5_module>
-        php_value newrelic.appname "Ecom"
-    </IfModule>
 
 
     <Directory />
@@ -28,7 +24,7 @@ cd /etc/apache2/sites-available/
     AllowOverride All
     </Directory>
 
-    <Directory /home/inikoo/ha/>
+    <Directory /home/inikoo/aw.au/EcomB2B >
     Options Indexes FollowSymLinks MultiViews
     AllowOverride All
     Order allow,deny
@@ -43,7 +39,7 @@ cd /etc/apache2/sites-available/
     Allow from all
     </Directory>
 
-    ErrorLog ${APACHE_LOG_DIR}/error.log
+    ErrorLog /home/inikoo/webs.error.log
 
     # Possible values include: debug, info, notice, warn, error, crit,
     # alert, emerg.
