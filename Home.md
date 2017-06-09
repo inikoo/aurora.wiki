@@ -9,3 +9,20 @@ things to do for new instance
     * server_files/smarty/cache
     * server_files/tmp
 
+
+for EcomB2B
+cd EcomB2B
+mkdir server_files
+cd server_files/
+mkdir smarty
+cd smarty
+mkdir cache; mkdir config; mkdir templates_c;
+cd ../
+mkdir tmp
+sudo chgrp -R www-data *
+sudo chmod g+w smarty/templates_c
+sudo chmod g+w smarty/cache
+sudo chmod g+w  tmp
+
+
+
