@@ -8,6 +8,9 @@ things to do for new instance
     * server_files/smarty/templates_c
     * server_files/smarty/cache
     * server_files/tmp
+    * external_libs/mpdf/tmp
+
+
 
 
 for EcomB2B
