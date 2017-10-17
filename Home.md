@@ -39,5 +39,7 @@ sudo chmod g+w smarty/cache
 
 sudo chmod g+w  tmp
 
-
-
+// tmp in pdf
+cd external_libs/mpdf
+mkdir tmp
+sudo chmod g+w tmp
