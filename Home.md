@@ -45,14 +45,14 @@ mkdir tmp
 sudo chmod g+w tmp
 
 
-// Ratchet 
+# Ratchet 
 
-in devel (MAC)
+## in devel (MAC)
 
-brew install zmq
-sudo pecl install zmq-beta
+* brew install zmq
+* sudo pecl install zmq-beta
 
-in production (Ubuntu)
+## in production (Ubuntu)
 
 
 
