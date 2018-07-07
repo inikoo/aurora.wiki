@@ -43,3 +43,16 @@ sudo chmod g+w  tmp
 cd external_libs/mpdf
 mkdir tmp
 sudo chmod g+w tmp
+
+
+// Ratchet 
+
+in devel (MAC)
+
+brew install zmq
+sudo pecl install zmq-beta
+
+in production (Ubuntu)
+
+
+
