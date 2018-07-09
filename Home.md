@@ -54,5 +54,10 @@ sudo chmod g+w tmp
 
 ## in production (Ubuntu)
 
+* adduser websocket
+* apt-get install libzmq3-dev
+* sudo pecl install zmq-beta
+
+
 
 
