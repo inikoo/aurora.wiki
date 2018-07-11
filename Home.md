@@ -57,7 +57,5 @@ sudo chmod g+w tmp
 * adduser websocket
 * apt-get install libzmq3-dev
 * sudo pecl install zmq-beta
-
-
-
+* add extension=zmq.so   to /etc/php5/cli/php.ini
 
