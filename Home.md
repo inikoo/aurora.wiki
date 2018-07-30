@@ -4,10 +4,11 @@ things to do for new instance
 
 1. in conf/ deal with:  dns.php & key.php
 1. add grp apache for all files
-1. g+w for:
+1. create and g+w for:
     * server_files/smarty/templates_c
     * server_files/smarty/cache
     * server_files/tmp
+    * server_files/pdf_tmp
     * external_libs/mpdf/tmp
 
 
