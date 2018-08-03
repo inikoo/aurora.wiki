@@ -74,6 +74,7 @@ sudo chmod g+w tmp
 * a2enmod proxy_wstunnel ;a2enmod proxy ;a2enmod proxy proxy_http
 * apt-get install libzmq3-dev
 * sudo pecl install zmq-beta (No need ->>>add extension=zmq.so   to /etc/php/7.2/cli/php.ini)
+* [Install composer](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-composer-on-ubuntu-18-04)  
 
 
 
