@@ -55,8 +55,10 @@ sudo chmod g+w tmp
 
 ## in production (Ubuntu)
 
-* adduser websocket
+* adduser websocket <--?? maybe not
+* a2enmod proxy_wstunnel ;a2enmod proxy ;a2enmod proxy proxy_http
 * apt-get install libzmq3-dev
-* sudo pecl install zmq-beta
-* add extension=zmq.so   to /etc/php5/cli/php.ini
+* sudo pecl install zmq-beta (No need ->>>add extension=zmq.so   to /etc/php/7.2/cli/php.ini)
+
+
 
