@@ -1,6 +1,17 @@
 Welcome to the aurora wiki!
 
 things to do for new instance
+* Get aurora sources:
+1.  Set up git in production
+  * `mkdir inikoo.git && cd inikoo.git`
+ * `git init --bare`
+1. If document root is `/var/www/example.com`. Create the hook inside the repo `jed hooks/post-receive` and write: 
+
+>   `#!/bin/sh` <br>
+>   `GIT_WORK_TREE=/var/www/example.com git checkout -f`
+
+
+
 
 1. in conf/ deal with:  dns.php & key.php
 1. add grp apache for all files
