@@ -1,6 +1,33 @@
 Welcome to the aurora wiki!
 
-things to do for new instance
+
+## in devel (MAC)
+
+* brew install zmq
+* sudo pecl install zmq-beta
+
+# to add an instance
+2. In the developer machine:
+  * `git remote add web ssh://inikoo@server.example.com/home/inikoo/website.git`
+  * `git push web +master:refs/heads/master`   
+3. Then to update the public we site do:
+ * `git push web`
+
+
+## in production (Ubuntu)
+
+* adduser websocket <--?? maybe not
+* a2enmod proxy_wstunnel ;a2enmod proxy ;a2enmod proxy proxy_http
+* apt-get install libzmq3-dev
+* sudo pecl install zmq-beta (No need ->>>add extension=zmq.so   to /etc/php/7.2/cli/php.ini)
+* [Install composer](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-composer-on-ubuntu-18-04)  
+* go instance dir and:
+`composer update`
+* [Install redis](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04)
+* [Install memcached](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-memcached-on-ubuntu-16-04)
+* sudo apt-get install php7.2-intl gearman-job-server php7.2-gearman  supervisor php-gettext php-soap
+
+##  Create a new instance
 * Get aurora sources:
 1.  Set up git in production
   * `mkdir inikoo.git && cd inikoo.git`
@@ -11,13 +38,9 @@ things to do for new instance
 >   `GIT_WORK_TREE=/var/www/example.com git checkout -f`
 
 
-2. In the developer machine:
-  * `git remote add web ssh://inikoo@server.example.com/home/inikoo/website.git`
-  * `git push web +master:refs/heads/master`   
-3. Then to update the public we site do:
- * `git push web`
 
-1. in conf/ deal with:  dns.php & key.php
+
+1. in keyring/ deal with:  dns.php & key.php
 1. add grp apache for all files
 1. create and g+w for:
     * server_files/smarty/templates_c
@@ -61,20 +84,9 @@ mkdir tmp
 sudo chmod g+w tmp
 
 
-# Ratchet 
 
-## in devel (MAC)
 
-* brew install zmq
-* sudo pecl install zmq-beta
 
-## in production (Ubuntu)
-
-* adduser websocket <--?? maybe not
-* a2enmod proxy_wstunnel ;a2enmod proxy ;a2enmod proxy proxy_http
-* apt-get install libzmq3-dev
-* sudo pecl install zmq-beta (No need ->>>add extension=zmq.so   to /etc/php/7.2/cli/php.ini)
-* [Install composer](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-composer-on-ubuntu-18-04)  
 
 
 
