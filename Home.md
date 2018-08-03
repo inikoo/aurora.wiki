@@ -11,7 +11,11 @@ things to do for new instance
 >   `GIT_WORK_TREE=/var/www/example.com git checkout -f`
 
 
-
+2. In the developer machine:
+  * `git remote add web ssh://inikoo@server.example.com/home/inikoo/website.git`
+  * `git push web +master:refs/heads/master`   
+3. Then to update the public we site do:
+ * `git push web`
 
 1. in conf/ deal with:  dns.php & key.php
 1. add grp apache for all files
