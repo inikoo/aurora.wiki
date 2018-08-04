@@ -27,6 +27,22 @@ Welcome to the aurora wiki!
 * [Install memcached](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-memcached-on-ubuntu-16-04)
 * sudo apt-get install php7.2-intl gearman-job-server php7.2-gearman  supervisor php-gettext php-soap
 
+
+
+##  Create a fork
+* add user fork
+* sudo sudovi and and the following line:
+fork   ALL=NOPASSWD:/usr/sbin/service supervisor *
+
+* grunt deploy_fork_external_libs; grunt deploy_fork_composer; grunt deploy_qfork
+* in fork user directory:
+** mkdir keyring;cd keyring; 
+ ln -s /home/inikoo/sk.au/keyring/dns.php dns.AWEU.php
+ ln -s /home/inikoo/sk.au/keyring/key.php key.AWEU.php
+
+
+
+
 ##  Create a new instance
 * Get aurora sources:
 1.  Set up git in production
@@ -41,6 +57,10 @@ Welcome to the aurora wiki!
 
 
 1. in keyring/ deal with:  dns.php & key.php
+
+
+==== Is the following instructions still needed???
+
 1. add grp apache for all files
 1. create and g+w for:
     * server_files/smarty/templates_c
