@@ -51,15 +51,19 @@ fork   ALL=NOPASSWD:/usr/sbin/service supervisor *
 1. If document root is `/var/www/example.com`. Create the hook inside the repo `jed hooks/post-receive` and write: 
 
 >   `#!/bin/sh` <br>
->   `GIT_WORK_TREE=/var/www/example.com git checkout -f`
+>   `GIT_WORK_TREE=/home/inikoo/sk.au.com git checkout -f`
 
 
 
 
 1. in keyring/ deal with:  dns.php & key.php
+
 sudo chown -R inikoo sk.au
+
 sudo chgrp -R www-data sk.au
+
 sudo chmod g+s sk.au
+
 sudo chmod u+s sk.au
 
 ==== Is the following instructions still needed???
