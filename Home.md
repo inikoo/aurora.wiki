@@ -45,13 +45,26 @@ fork   ALL=NOPASSWD:/usr/sbin/service supervisor *
 
 ##  Create a new instance
 * Get aurora sources:
+
+mkdir sk.au
+sudo chgrp -R www-data sk.au
+sudo chmod g+s sk.au
+sudo chmod u+s sk.au
+
+
 1.  Set up git in production
   * `mkdir inikoo.git && cd inikoo.git`
  * `git init --bare`
-1. If document root is `/var/www/example.com`. Create the hook inside the repo `jed hooks/post-receive` and write: 
 
+1. If document root is `/home/inikoo/sk.au`. Create the hook inside the repo `jed hooks/post-receive` and write: 
 >   `#!/bin/sh` <br>
->   `GIT_WORK_TREE=/home/inikoo/sk.au.com git checkout -f`
+>   `GIT_WORK_TREE=/home/inikoo/sk.au.com git checkout -f
+
+sudo chgrp -R www-data sk.
+sudo chmod g+s inikoo
+sudo chmod u+s inikoo
+
+`
 
 
 
