@@ -57,7 +57,10 @@ fork   ALL=NOPASSWD:/usr/sbin/service supervisor *
 
 
 1. in keyring/ deal with:  dns.php & key.php
-
+sudo chown -R inikoo sk.au
+sudo chgrp -R www-data sk.au
+sudo chmod g+s sk.au
+sudo chmod u+s sk.au
 
 ==== Is the following instructions still needed???
 
