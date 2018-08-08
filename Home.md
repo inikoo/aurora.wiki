@@ -79,6 +79,11 @@ sudo chmod g+s sk.au
 
 sudo chmod u+s sk.au
 
+
+composer update
+cd EcomB2B
+composer update
+
 ==== Is the following instructions still needed???
 
 1. add grp apache for all files
