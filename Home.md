@@ -31,6 +31,8 @@ Welcome to the aurora wiki!
 
 ##  Create a fork
 * add user fork
+sudo adduser fork www-data  <-- add fork to www-data group
+
 * sudo sudovi and and the following line:
 fork   ALL=NOPASSWD:/usr/sbin/service supervisor *
 
