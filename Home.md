@@ -130,6 +130,8 @@ cd external_libs/mpdf
 mkdir tmp
 sudo chmod g+w tmp
 
+## Elasticsearch
+https://www.howtoforge.com/tutorial/ubuntu-elastic-stack/
 
 
 
