@@ -157,7 +157,9 @@ htpasswd -c /etc/apache2/.htpasswd inikoo
         CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 </VirtualHost>
-`
+
+The private key should be in the PKCS8 format and with the correct permissions check below
+https://www.itzgeek.com/how-tos/linux/debian/how-to-setup-elk-stack-on-debian-9-debian-8.html
 
 
 
