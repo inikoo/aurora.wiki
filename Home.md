@@ -136,7 +136,7 @@ instead of gnix use apache for the reverse proxy
 https://www.techrepublic.com/article/how-to-setup-a-reverse-proxy-on-ubuntu-server-18-04/
 https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04
 htpasswd -c /etc/apache2/.htpasswd inikoo
-`<VirtualHost *:80>
+`\<VirtualHost *:80>
         ServerName kib.inikoo.com
         ServerAdmin raul@inikoo.com
         ProxyPreserveHost On
