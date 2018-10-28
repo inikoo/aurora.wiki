@@ -136,7 +136,8 @@ instead of gnix use apache for the reverse proxy
 https://www.techrepublic.com/article/how-to-setup-a-reverse-proxy-on-ubuntu-server-18-04/
 https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04
 htpasswd -c /etc/apache2/.htpasswd inikoo
-`\<VirtualHost *:80>
+```
+<VirtualHost *:80>
         ServerName kib.inikoo.com
         ServerAdmin raul@inikoo.com
         ProxyPreserveHost On
@@ -154,7 +155,8 @@ htpasswd -c /etc/apache2/.htpasswd inikoo
         ErrorLog ${APACHE_LOG_DIR}/error.log
         CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-</VirtualHost>`
+</VirtualHost>
+```
 
 The private key should be in the PKCS8 format and with the correct permissions check below
 https://www.itzgeek.com/how-tos/linux/debian/how-to-setup-elk-stack-on-debian-9-debian-8.html
