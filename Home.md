@@ -4,7 +4,9 @@ Welcome to the aurora wiki!
 ## in devel (MAC)
 
 * brew install zmq
-* sudo pecl install zmq-beta
+* sudo pecl install zmq-beta <-- dont work
+
+http://zeromq.org/bindings:php but use https://github.com/alexat/php-zmq instead
 
 # to add an instance
 2. In the developer machine:
