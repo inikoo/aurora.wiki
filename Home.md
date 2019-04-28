@@ -29,7 +29,7 @@ http://zeromq.org/bindings:php but use https://github.com/alexat/php-zmq instead
 * [Install memcached](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-memcached-on-ubuntu-16-04)
 * sudo apt-get install php7.2-intl gearman-job-server php7.2-gearman  supervisor php-gettext php-soap
 
-
+sudo apt install pngcrush libjpeg-progs jpegoptim gifsicle
 
 ##  Create a fork
 * add user fork
