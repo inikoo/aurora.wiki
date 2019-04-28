@@ -132,6 +132,17 @@ cd external_libs/mpdf
 mkdir tmp
 sudo chmod g+w tmp
 
+### image DB
+sudo chgrp www-data img
+sudo chmod g+w img
+cd app_files; php create_img_directories.php
+cd ..
+sudo chgrp www-data -R db
+sudo chgrp www-data -R cache
+
+
+
+
 ## Elasticsearch
 
 * https://www.howtoforge.com/tutorial/ubuntu-elastic-stack/
