@@ -21,7 +21,7 @@ http://zeromq.org/bindings:php but use https://github.com/alexat/php-zmq instead
 * adduser websocket <--?? maybe not
 * a2enmod proxy_wstunnel ;a2enmod proxy ;a2enmod proxy proxy_http
 * apt-get install libzmq3-dev
-* sudo pecl install zmq-beta (No need ->>>add extension=zmq.so   to /etc/php/7.2/cli/php.ini)
+* sudo apt install php-zmq
 * [Install composer](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-composer-on-ubuntu-18-04)  
 * go instance dir and:
 `composer update`
